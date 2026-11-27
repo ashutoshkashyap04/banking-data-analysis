@@ -127,7 +127,7 @@ LEFT JOIN loan_payments lp
 GROUP BY b.branch_id, b.branch_name
 ORDER BY total_collected DESC;
 
--- Branch-wise monthly performance
+-- Branch-wise monthly transaction performance
 
 SELECT 
 	b.branch_name,
