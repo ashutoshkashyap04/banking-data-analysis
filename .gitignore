@@ -1,1 +1,4 @@
 data/
+
+# Power BI files
+*.pbix
