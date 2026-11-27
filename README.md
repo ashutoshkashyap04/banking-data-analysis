@@ -1,17 +1,17 @@
 # 🏦 Banking Data Analysis | SQL & Power BI
 
-\<p align="center">
-&#x20; \<strong>Turning Banking Data into Business Insights\</strong>
-&#x20; \<br/>
-&#x20; An End-to-End Data Analytics Project using PostgreSQL and Power BI
-\</p>
+<p align="center">
+  <strong>Turning Banking Data into Business Insights</strong>
+  <br>
+  An End-to-End Data Analytics Project using PostgreSQL and Power BI
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/SQL-PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/SQL-PostgreSQL-336791?style=for-the-badge\&logo=postgresql\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Visualization-Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Visualization-Power%20BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/Database-Relational-blue?style=for-the-badge](https://img.shields.io/badge/Database-Relational-blue?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Project-Data%20Analytics-success?style=for-the-badge](https://img.shields.io/badge/Project-Data%20Analytics-success?style=for-the-badge)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL-PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Visualization-Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
+  <img src="https://img.shields.io/badge/Database-Relational-blue?style=for-the-badge" alt="Relational Database">
+  <img src="https://img.shields.io/badge/Project-Data%20Analytics-success?style=for-the-badge" alt="Data Analytics">
+</p>
 
 ---
 
@@ -387,9 +387,3 @@ AI & Cyber Security Student&#x20;
 - 🔗 Project Repository: [Banking Data Analysis](https://github.com/ashutoshkashyap04/banking-data-analysis)
 
 ---
-
-\<p align="center">
-&#x20; \<strong>⭐ If you find this project useful, consider giving the repository a star!\</strong>
-&#x20; \<br/>\<br/>
-&#x20; \<i>Exploring data. Discovering patterns. Driving better business decisions.\</i>
-\</p>
